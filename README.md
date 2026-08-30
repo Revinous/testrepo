@@ -1,12 +1,12 @@
 # Syncore lifecycle fixture
 
-This repository is a deliberately small, dependency-free fixture for validating a governed
+This branch is a deliberately small, dependency-free Node.js fixture for validating a governed
 bug-fix lifecycle against a real GitHub repository.
 
 Run its tests with:
 
 ```bash
-python -m unittest discover -v
+npm test
 ```
 
 The baseline intentionally contains a username-normalization defect. Syncore should repair the
