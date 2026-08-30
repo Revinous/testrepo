@@ -4,4 +4,8 @@ function normalizeUsername(value) {
   return value.trim().toLowerCase();
 }
 
-module.exports = { normalizeUsername };
+function isNormalizedUsername(value) {
+  return typeof value === "string" && value === normalizeUsername(value);
+}
+
+module.exports = { normalizeUsername, isNormalizedUsername };
