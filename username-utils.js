@@ -1,7 +1,7 @@
 "use strict";
 
 function normalizeUsername(value) {
-  return value.trim();
+  return value.trim().toLowerCase();
 }
 
 module.exports = { normalizeUsername };
